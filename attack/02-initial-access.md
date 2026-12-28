@@ -1,11 +1,11 @@
-# Phase 2: Initial Access — RDP Brute Force
+# Phase 2: Initial Access - RDP Brute Force
 
 ## Objective
 Gain initial access to the Windows host using the RDP service identified during reconnaissance.
 
 ## Technique
-**Brute Force: Password Guessing** — [T1110.001](https://attack.mitre.org/techniques/T1110/001/)\
-**Remote Services: Remote Desktop Protocol** — [T1021.001](https://attack.mitre.org/techniques/T1021/001/)\
+**Brute Force: Password Guessing** - [T1110.001](https://attack.mitre.org/techniques/T1110/001/)\
+**Remote Services: Remote Desktop Protocol** - [T1021.001](https://attack.mitre.org/techniques/T1021/001/)\
 **Tactics:** Credential Access, Lateral Movement / Initial Access
 
 ## What I Did
