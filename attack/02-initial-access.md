@@ -29,4 +29,4 @@ The brute force returned valid credentials, and I confirmed access by logging in
 
 ## Notes
 - This simulates a common real-world scenario: internet- or network-exposed RDP with weak or guessable passwords remains one of the most frequently abused initial access vectors (e.g. in ransomware intrusions).
-- A production environment should have RDP restricted to a VPN or jump host, account lockout policies enabled, and MFA on remote access — all of which would have slowed or blocked this attempt.
+- A production environment should have RDP restricted to a VPN or jump host, account lockout policies enabled, and MFA on remote access - all of which would have slowed or blocked this attempt.
