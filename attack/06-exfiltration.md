@@ -42,7 +42,7 @@ I retried the transfer, and Meterpreter successfully downloaded the file to the 
 
 <img width="1919" height="894" alt="Screenshot 2026-11-24 145049" src="https://github.com/user-attachments/assets/7cdc8080-1b91-4baf-8150-b29007c7171f" />
 
-I then confirmed if the file was indeed transferred to the kali machine by running the `ls -ltr` command.
+I then confirmed if the file was indeed transferred to the kali machine by running the `ls -ltr` command in my kali machine.
 
 Results:
 
