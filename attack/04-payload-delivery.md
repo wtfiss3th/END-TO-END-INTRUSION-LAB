@@ -4,8 +4,8 @@
 Generate a backdoor payload disguised as a legitimate update utility, and deliver it to the compromised host for execution.
 
 ## Techniques
-**Develop Capabilities: Malware** — [T1587.001](https://attack.mitre.org/techniques/T1587/001/)\
-**Ingress Tool Transfer** — [T1105](https://attack.mitre.org/techniques/T1105/)\
+**Develop Capabilities: Malware** - [T1587.001](https://attack.mitre.org/techniques/T1587/001/)\
+**Ingress Tool Transfer** - [T1105](https://attack.mitre.org/techniques/T1105/)\
 **Tactics:** Resource Development, Command and Control
 
 ## What I Did
