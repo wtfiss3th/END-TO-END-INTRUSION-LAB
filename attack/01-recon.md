@@ -4,7 +4,7 @@
 Identify live hosts and running services on the target subnet before attempting any access.
 
 ## Technique
-**Network Service Scanning** — [T1046](https://attack.mitre.org/techniques/T1046/)
+**Network Service Scanning** - [T1046](https://attack.mitre.org/techniques/T1046/)
 **Tactic:** Discovery
 
 ## What I Did
@@ -14,8 +14,8 @@ From the attacker machine (`192.168.56.11`), I ran an nmap scan against the lab'
 nmap -sS -sV  192.168.56.0/24
 ```
 
-- `-sS` — SYN scan
-- `-sV` — service/version detection
+- `-sS` - SYN scan
+- `-sV` - service/version detection
 
 ## Result
 
